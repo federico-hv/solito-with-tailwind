@@ -9,6 +9,9 @@
       "bundleIdentifier": "com.solito.blank"
     },
     "newArchEnabled": true,
+    "web": {
+      "bundler": "metro"
+    },
     "experiments": {
       "reactCanary": true
     }
